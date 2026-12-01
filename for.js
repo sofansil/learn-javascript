@@ -32,3 +32,18 @@ hot.forEach((member, index) => {
 
 console.log("---------------- 반복문 테스트 완료 (3)");
 
+const resceneMembers = ["wony", "liv", "minami", "may", "zema"];
+
+// 자주 사용되는 배열함수
+// map: 기존 배열을 조작하여 새로운 배열을 리턴
+const emojiMember = resceneMembers.map((member) => `😊 ${member} 😎`);
+console.log(emojiMember);
+console.log(resceneMembers);
+
+
+// filter: 배열안의 요소들 중에서 특정 조건을 만족하는 요소를 묶어서 새로운 배열로 리턴
+const filterMembers = resceneMembers.filter((member) => member.includes("m"));
+console.log(filterMembers);
+
+console.log("---------------- 반복문 테스트 완료 (4)");
+
