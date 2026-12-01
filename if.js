@@ -57,3 +57,42 @@ console.log("🔫🔫🔫 returnGames:", returnGames(3));
 
 
 console.log("---------------- 조건문 테스트 완료 (2)");
+
+// 비교 연산자
+console.log(10 == "10") // 값만 비교
+console.log(10 === "10") // 데이터 타입까지 비교
+
+console.log(10 != 10) // false
+console.log(10 !== "10") // true
+
+/**
+ * 자바스크립트에서 false로 간주되는 것들
+ * - 0
+ * - ""
+ * - null
+ * - undefined
+ * - NaN
+ * - false
+*/
+
+const userInput = ""; // 예시 사용자 입력값
+
+!userInput ? console.log("사용자 입력이 없습니다.") : console.log("사용자 입력:", userInput);
+
+if (!userInput) {
+  console.log("사용자 입력이 없습니다.");
+}
+
+console.log("---------------- 조건문 테스트 완료 (3)");
+
+
+
+
+
+
+
+
+
+
+
+console.log("---------------- 조건문 테스트 완료 (4)");
