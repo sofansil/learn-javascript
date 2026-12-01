@@ -125,6 +125,6 @@ const dutchPay = (totalAmount, numberOfPeople) => {
 }
 
 // 함수 실행 예시
-console.log(dutchPay(210000, 3));
-console.log(dutchPay(150000, 4));
-console.log(dutchPay(480000, 4));
+console.log("🚀 ~ ",dutchPay(210000, 3));
+console.log("🚀 ~ ", dutchPay(150000, 4));
+console.log("🚀 ~ ", dutchPay(480000, 4));
