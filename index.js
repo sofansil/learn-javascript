@@ -49,3 +49,78 @@ console.log("🚀 ~ typeof isDarkMode:", typeof isDarkMode)
 console.log("🚀 ~ typeof text:", typeof text)
 console.log("🚀 ~ typeof emptyValue:", typeof emptyValue)
 console.log("🚀 ~ typeof notAssigned:", typeof notAssigned)
+
+
+/**
+ * 함수: 특정 기능을 수행하도록 만든 코드 조각
+ */
+
+// 함수정의
+function greeting() {
+  // 실행할 로직
+  console.log("사용자님, 반갑습니다.")
+}
+
+// 화살표 함수 변환
+// const greeting =() => {}
+const greetingArrow = () => {
+  // 실행할 로직
+  console.log("사용자님, 반갑습니다.")
+}
+
+// 함수 실행, 호출
+greeting();
+greetingArrow();
+
+// 미션: calualator 함수 만들기(1201 + 1127이 콘솔에 출력된 함수)
+const calculator = () => {
+  console.log(1201 + 1127)
+}
+
+// 함수 실행 예시
+calculator();
+
+// parameter (매개변수): 함수를 정의하는 부분에서 받는 변수
+const userGreeting = (username, MBTI) => {
+  // 실행할 로직
+  console.log(`${username}님, 반갑습니다. 당신의 성격 유형은 ${MBTI}입니다.`);
+}
+
+// 함수 실행 예시
+userGreeting("Yunseul", "INFP");
+userGreeting("Sofansil", "ENFP");
+
+// console.log("username", username);
+
+// 미션: add 함수에서 숫자 2개를 parameter로 받아서 콘솔에 출력하는 함수
+const add = (num1, num2) => {
+  console.log("결과:", num1 + num2)
+}
+
+// 함수 실행 예시
+add(3, 5);
+add(10, 20);
+
+// function multiply: 두 숫자를 곱한 결과를 반환하는 함수
+const multiply = (num1, num2) => {
+  return num1 * num2;
+}
+
+const double = (num) => {
+  return multiply(num, 2);
+}
+
+// 함수 실행 예시
+const result = multiply(3, 5);
+console.log("result:", result);
+console.log("double:", double(result));
+
+// 미션: 더치페이 계산기 함수 만들기
+
+const dutchPay = (totalAmount, numberOfPeople) => {
+  const amountPerPerson = totalAmount / numberOfPeople;
+  console.log(`총 금액 ${totalAmount}원을 ${numberOfPeople}명이 나누면 1인당 ${amountPerPerson}원입니다.`);
+}
+
+// 함수 실행 예시
+dutchPay(210000, 3);
