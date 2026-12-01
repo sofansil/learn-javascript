@@ -119,8 +119,12 @@ console.log("double:", double(result));
 
 const dutchPay = (totalAmount, numberOfPeople) => {
   const amountPerPerson = totalAmount / numberOfPeople;
-  console.log(`총 금액 ${totalAmount}원을 ${numberOfPeople}명이 나누면 1인당 ${amountPerPerson}원입니다.`);
+  
+  return amountPerPerson;
+
 }
 
 // 함수 실행 예시
-dutchPay(210000, 3);
+console.log(dutchPay(210000, 3));
+console.log(dutchPay(150000, 4));
+console.log(dutchPay(480000, 4));
